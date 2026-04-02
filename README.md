@@ -33,23 +33,9 @@ The dashboard provides insights into accident patterns based on state, city, sev
 * DAX
 * Data Visualization
 
----
-
-## 📸 Dashboard Preview
-
-![Dashboard](images/dashboard.png)
-
----
-
 ## 🚀 Learnings
 
 * Built interactive dashboards using Power BI
 * Improved data storytelling skills
 * Avoided misleading visualizations
 * Focused on meaningful insights
-
----
-
-## 👨‍💻 Author
-
-Sharfuddin Ahmed
